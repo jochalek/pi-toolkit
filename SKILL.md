@@ -49,8 +49,8 @@ session continuity.
    ask the user to confirm the product scope; do not invent a roadmap and call it agreed scope.
 5. **Record these user preferences in every applicable `AGENTS.md`:**
    - Use `mise` to manage language runtimes and project tools when it is applicable and available
-     or appropriate for the project. Respect an existing toolchain if the project documents a
-     different required manager; ask before changing an established toolchain. Do not create a
+     or appropriate for the project. If the project uses a different manager,
+     ask before changing an established toolchain. Do not create a
      `mise.toml` without a project need or user agreement.
    - Write user-facing prose in **ASD-STE100 Simplified Technical English** by default, unless the
      user specifically asks for the agent's opinion. In that case, give the requested opinion
