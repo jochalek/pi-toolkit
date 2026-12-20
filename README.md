@@ -10,12 +10,6 @@ Install the package from Git:
 pi install git:github.com/jochalek/pi-toolkit
 ```
 
-To pin a release, add a tag after `@`, for example:
-
-```bash
-pi install git:github.com/jochalek/pi-toolkit@v1.0.0
-```
-
 Update installed packages with:
 
 ```bash
@@ -27,6 +21,7 @@ Run `/reload` in a running Pi session after an install or update.
 ## Skills
 
 - `new-project-harness` — Bootstrap a new or existing project with the agent harness files. Invoke it with `/skill:new-project-harness` or ask Pi to set up the project for agent work. The harness templates are based on the MIT-licensed [Walking Labs templates](https://github.com/walkinglabs/learn-harness-engineering/tree/main/skills/harness-creator/templates).
+- `project-scope-audit` — Audit and simplify over-specified projects, redundant agent-facing Markdown, and unnecessary comments. Invoke it with `/skill:project-scope-audit` or ask Pi to audit the project scope.
 
 ## Add resources
 
